@@ -6,11 +6,10 @@ currently learning systems programming and embedded stuff. most of my projects a
 
 
 ## projects
-
-- [demoscene](https://github.com/anshaljkk/demoscene) - 3d renderer
-- [bytebeat-synth](https://github.com/anshaljkk/bytebeat-synth) - makes sounds on arduino
-- [linux-telemetry](https://github.com/anshaljkk/linux-telemetry) - reads cpu/ram and sends to arduino
-- [gameengines](https://github.com/anshaljkk/gameengines) - physics sim + terminal game, wip
+[demoscene](https://github.com/anshaljkk/demoscene) 3d renderer
+[bytebeat-synth](https://github.com/anshaljkk/bytebeat-synth) makes sounds on arduino
+[linux-telemetry](https://github.com/anshaljkk/linux-telemetry) reads cpu/ram and sends to arduino
+[gameengines](https://github.com/anshaljkk/gameengines) physics sim + terminal game, wip
 
 ---
 
@@ -20,4 +19,4 @@ currently learning systems programming and embedded stuff. most of my projects a
 - Linux
 - a bit of embedded C
 
-im a second year bsc it student. most of this is stuff is inspirations from competetions i have seen or game logics
+im a bsc it student. most of this is stuff is inspirations from competetions i have seen or game logics
